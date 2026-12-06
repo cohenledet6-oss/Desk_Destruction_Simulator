@@ -1,0 +1,45 @@
+DESK DESTRUCTION SIMULATOR
+==========================
+
+ENGINEERING SIMULATION RESULTS
+
+Number of desk designs: 4
+Number of loading scenarios: 1000
+Total engineering evaluations: 4000
+
+DESIGN RANKINGS
+--------------------------
+
+Rank 1: Heavy-Duty
+Material: Solid Wood
+Failure rate: 0.00%
+Maximum stress: 4.44 MPa
+Maximum deflection: 2.24 mm
+
+Rank 2: Reinforced
+Material: Solid Wood
+Failure rate: 0.00%
+Maximum stress: 6.40 MPa
+Maximum deflection: 3.88 mm
+
+Rank 3: Basic College
+Material: Plywood
+Failure rate: 68.60%
+Maximum stress: 12.34 MPa
+Maximum deflection: 14.28 mm
+
+Rank 4: Budget
+Material: Particleboard
+Failure rate: 83.20%
+Maximum stress: 12.34 MPa
+Maximum deflection: 38.09 mm
+
+ENGINEERING RECOMMENDATION
+--------------------------
+Best-ranked design under the selected criteria: Heavy-Duty
+Failure rate: 0.00%
+
+Ranking is based on failure rate and maximum deflection. A lower failure rate is preferred.
+
+LIMITATIONS
+The desktop is modeled as a simply supported rectangular beam under a centered point load. Frame reinforcement, joints, buckling, fatigue, and uneven load distribution are not modeled. Results are theoretical estimates.

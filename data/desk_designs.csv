@@ -1,0 +1,5 @@
+name,material,width,thickness,span,frame_material,maximum_deflection
+Basic College,Plywood,0.45,0.018,1.0,Metal,0.005
+Reinforced,Solid Wood,0.45,0.025,1.0,Metal,0.005
+Heavy-Duty,Solid Wood,0.45,0.03,1.0,Metal,0.003
+Budget,Particleboard,0.45,0.018,1.0,Solid Wood,0.008
